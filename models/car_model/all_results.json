@@ -1,0 +1,16 @@
+{
+    "epoch": 5.0,
+    "eval_bleu": 0.32379033756902087,
+    "eval_loss": 1.403915286064148,
+    "eval_rouge1": 0.6276125757319013,
+    "eval_rouge2": 0.3216763220439691,
+    "eval_rougeL": 0.5095432885316153,
+    "eval_runtime": 1.3739,
+    "eval_samples_per_second": 2.184,
+    "eval_steps_per_second": 0.728,
+    "total_flos": 732536808407040.0,
+    "train_loss": 1.3499272346496582,
+    "train_runtime": 31.4787,
+    "train_samples_per_second": 3.653,
+    "train_steps_per_second": 0.318
+}

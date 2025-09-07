@@ -1,0 +1,11 @@
+{
+    "epoch": 5.0,
+    "eval_bleu": 0.3250878909081975,
+    "eval_loss": 1.1786022186279297,
+    "eval_rouge1": 0.6512688070189424,
+    "eval_rouge2": 0.3561490133233234,
+    "eval_rougeL": 0.5785302799745841,
+    "eval_runtime": 1.2985,
+    "eval_samples_per_second": 2.31,
+    "eval_steps_per_second": 0.77
+}
